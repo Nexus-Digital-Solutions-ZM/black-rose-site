@@ -6,7 +6,7 @@ Marketing website for **Blackrose Events Limited**, an events company offering e
 
 | | |
 |---|---|
-| **Version** | 1.0.0 (see [CHANGELOG](CHANGELOG.md)) |
+| **Version** | 1.0.1 (see [CHANGELOG](CHANGELOG.md)) |
 | **Type** | Static website: HTML5, CSS3, vanilla JavaScript |
 | **Build step** | None. No dependencies, no package manager |
 | **Hosting** | GitHub Pages (or any static host) |

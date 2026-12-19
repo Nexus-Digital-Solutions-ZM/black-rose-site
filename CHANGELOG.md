@@ -3,6 +3,13 @@
 All notable changes to this project are documented here.
 Format based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versioning follows [Semantic Versioning](https://semver.org/).
 
+## [1.0.1] - 2026-12-20
+
+### Changed
+- Removed the page numbers (01-05) beside the links in the mobile menu.
+- Removed the 01/02/03 numerals from the three service cards on the home page.
+- Numbered sequences that show an order or list are unchanged: the four planning stages on the planning page and the four "Why Blackrose" tiles.
+
 ## [1.0.0] - 2026-12-19
 
 First production release.
